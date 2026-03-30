@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishav Pandit | Background Designer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #0f0f0f;
+            color: #fff;
+            text-align: center;
+        }
+        header {
+            padding: 25px;
+            background: #1a1a1a;
+        }
+        h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        p {
+            color: #aaa;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+        .card {
+            background: #1c1c1c;
+            border-radius: 12px;
+            padding: 10px;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .caption {
+            margin-top: 10px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Rishav Pandit</h1>
+    <p>Background Designer | Comic Artist</p>
+</header>
+
+<section class="gallery">
+
+    <div class="card">
+        <img src="bg1.jpg" alt="Interior Perspective">
+        <div class="caption">Interior Perspective Scene (Detailed Architecture)</div>
+    </div>
+
+    <div class="card">
+        <img src="bg2.jpg" alt="Car Scene">
+        <div class="caption">Outdoor Car Scene with Environment Elements</div>
+    </div>
+
+    <div class="card">
+        <img src="bg3.jpg" alt="Indian Room">
+        <div class="caption">Indian Middle Class Room (Story-based Background)</div>
+    </div>
+
+</section>
+
+</body>
+</html>
